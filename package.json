@@ -1,6 +1,6 @@
 {
   "name": "olo-style",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Layered, zero-dependency CSS UI foundation for layout, color, typography, and iconography",
   "license": "MIT",
   "author": "Sebastian Luksic",
