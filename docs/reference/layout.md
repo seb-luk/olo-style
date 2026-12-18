@@ -85,6 +85,7 @@ Override these in `:root` to reconfigure the grid without writing media queries.
 Public tokens for use in your own components and stylesheets:
 
 ### Layout & Geometry
+
 | Property | Default | Description |
 | :--- | :--- | :--- |
 | `--layout--unit` | `var(--grid--unit)` | Active base module (`4px`) |
@@ -103,6 +104,7 @@ Public tokens for use in your own components and stylesheets:
 | `--layout--ease--100` | `var(--motion--ease--100)` | Default easing curve |
 
 ### Spacing Scale (Multiples of `--grid--unit`)
+
 | Property | Value (`4px` base) | Role Token Aliases |
 | :--- | :--- | :--- |
 | `--space--100` | `4px` | — |
@@ -139,6 +141,7 @@ Public tokens for use in your own components and stylesheets:
 ## 5. Utility Classes (`olo.utilities`)
 
 ### Prop-Driven Responsive Utilities
+
 | Class | Behavior | Custom Properties |
 | :--- | :--- | :--- |
 | `.l-w` | Sets element width to *N* global columns (works anywhere) | `--span`, `--span--md`, `--span--lg` |
@@ -146,6 +149,7 @@ Public tokens for use in your own components and stylesheets:
 | `.l-col` | Places and spans a grid item inside `.l-grid` | `--span`, `--span--md`, `--span--lg`, `--start`, `--start--md`, `--start--lg` |
 
 ### Fixed Layout & Visibility Utilities
+
 | Class | Behavior |
 | :--- | :--- |
 | `.l-full` | `inline-size: 100%` |

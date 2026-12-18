@@ -19,6 +19,7 @@ Install the package with `npm install olo-style`. Then import it at the top of y
 
 > [!IMPORTANT]
 > With Vite 8, set the CSS target in `vite.config.ts`. The default target rewrites `light-dark()`, and `.scheme-dark` then has no effect in production builds:
+>
 > ```ts
 > build: {
 >   cssTarget: ['chrome125', 'edge125', 'firefox128', 'safari17.5'],
@@ -98,6 +99,7 @@ When you want auto-placement, equal row heights, or multi-column card grids, com
 - **Typography:** Pick a semantic role class (`.t-title`, `.t-h1`..`.t-h5`, `.t-body`, `.t-marginalia`, `.t-code`). All line-heights automatically snap to the 4px baseline grid. Wrap raw CMS or Markdown HTML in `.t-prose` for automatic editorial spacing.
 - **Color:** Use role utilities (`.c-headline`, `.c-primary`, `.c-secondary`, `.c-highlight`, `.bg-canvas`, `.bg-highlight-100`, `.bd-100`). Never hardcode hex values in components — Light and Dark Mode switch automatically.
 - **Icons:** Use CSS masks for decorative icons (`<span class="i i-arrow-right" aria-hidden="true"></span>`) or the SVG sprite when you need stroke control:
+
   ```html
   <a href="/work/" class="i-text">
     View work <span class="i i-chevron-right" aria-hidden="true"></span>

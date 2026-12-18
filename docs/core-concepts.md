@@ -34,6 +34,7 @@ flowchart LR
 | `olo.utilities` | **Top** | Single-purpose and custom-prop-driven classes | Yes |
 
 ### Why this matters for you
+
 - **Your app CSS is unlayered**, which means it automatically beats *every* layer in `olo-style` — no `!important`, no specificity battles.
 - **Framework selectors use `:where()`**, keeping their specificity at `0`. Even within the same layer, a single class overrides them cleanly.
 
@@ -43,7 +44,7 @@ flowchart LR
 
 Every token follows one grammar:
 
-```
+```text
 --{domain}--{prop}--{step}--{state}
 ```
 
@@ -68,15 +69,20 @@ Every token follows one grammar:
 All four areas follow the same reactive CSS pattern:
 
 ### Layout: Global Column Math
+
 Breakpoints only swap *input* variables (`--grid--columns--sm/md/lg`). The formula stays fixed:
+
 ```css
 --_inner: min(var(--_page-w) - 2 * var(--_margin), var(--grid--max--100));
 --_col-w: calc((var(--_inner) - (var(--_cols) - 1) * var(--_gap)) / var(--_cols));
 ```
+
 Because `--_page-w`, `--_inner`, `--_col-w`, `--_gap`, and `--_margin` are registered via `@property` with `syntax: '<length>'`, they resolve to fixed pixels **once, on the direct children of `.olo-root`**, and inherit unchanged to every descendant.
 
 ### Color: OKLCH Hue-Shifted Ramps + `light-dark()`
+
 `olo-style` defines five color families: `neutral`, `base`, `structure`, `accent`, and `signal`. Given a base color anchor (in hex, rgb, hsl, or oklch) and a per-family `--shade--<family>--shift` arc (in degrees from step `50` to `900`), `olo.system` derives all 10 shade steps via relative color syntax:
+
 ```css
 --shade--accent--200: oklch(
   from var(--shade--accent)
@@ -85,17 +91,23 @@ Because `--_page-w`, `--_inner`, `--_col-w`, `--_gap`, and `--_margin` are regis
   calc(h + var(--ramp--hue--200) * var(--shade--accent--shift))
 );
 ```
+
 Semantic tokens pair Light and Dark values via `light-dark()`. Flipping `color-scheme` on any element (`.scheme-dark` / `.scheme-light`) re-themes that entire subtree automatically. The `.scheme-*` classes also reset the text color, so plain text in the subtree adapts too.
 
 ### Typography: Fluid Scale Snapped to a Fixed Baseline
+
 Heading sizes scale smoothly via `clamp()`, while every line-height snaps to a multiple of `--grid--unit` (`4px`) using CSS `round()`:
+
 ```css
 --text--head1--leading: round(up, calc(var(--text--head1--size) * var(--font--leading--200)), var(--grid--unit));
 ```
+
 All spacing tokens (`--space--100` through `--space--1000`) are also strict multiples of `--grid--unit`, keeping vertical rhythm intact across viewports.
 
 ### Iconography: One Source, Two Delivery Modes
+
 In the `olo-style` repository, icons live as plain SVGs in `icons/*.svg`. `scripts/generate.mjs` outputs:
+
 1. **CSS Mask utilities** (`src/generated/icons.css`) — monochrome, zero-markup icons (`.i.i-arrow-right`) that inherit `color`.
 2. **SVG Sprite** (`src/generated/icons.svg`) — `<svg class="i"><use href="...#arrow-right"/></svg>` when you need custom stroke weights (`--icon--stroke`).
 

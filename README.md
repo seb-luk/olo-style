@@ -157,7 +157,7 @@ Every area follows the same three-tier pipeline, isolated in explicit CSS cascad
 
 Tokens use `--` between segments and single `-` inside a segment:
 
-```
+```text
 --{domain}--{prop}--{step}--{state}
 ```
 
@@ -175,11 +175,13 @@ Tokens use `--` between segments and single `-` inside a segment:
 Start with the guides if you are new, then use the reference layer when looking up exact classes or tokens:
 
 ### Guides
+
 - 🚀 [**Getting Started**](./docs/getting-started.md) — Step-by-step walkthrough from setup to your first themed page.
 - 💡 [**Core Concepts & Architecture**](./docs/core-concepts.md) — Cascade layers, token tiers, responsive custom props, and the 3-level customization model.
 - 🍳 [**Recipes & Practical Patterns**](./docs/recipes.md) — Asymmetric grids, brand theming, dark-mode sections, editorial prose, and SVG sprites.
 
 ### Reference (All Utilities & Customizable Properties)
+
 - 📐 [**Layout & Space Reference**](./docs/reference/layout.md)
 - 🎨 [**Color Reference**](./docs/reference/color.md)
 - 🔤 [**Typography Reference**](./docs/reference/typography.md)

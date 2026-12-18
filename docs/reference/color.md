@@ -7,6 +7,7 @@ Complete reference of all customizable properties, shade ramps, semantic tokens,
 ## 1. Primitive Properties (`olo.primitives`)
 
 ### Base Color Anchors & Per-Family Hue Shifts
+
 `olo-style` provides **five** color families. Pass any CSS color format (hex, rgb, hsl, oklch) as the base anchor and a unitless `--shift` value in degrees (the total hue arc swept from step `50` to step `900`). Changing an anchor or its shift automatically regenerates all 10 steps (`50`–`900`) in `olo.system`.
 
 | Family | Anchor Property | Default | Shift Property | Default Shift | Role |
@@ -20,6 +21,7 @@ Complete reference of all customizable properties, shade ramps, semantic tokens,
 - `--shade--white`: `#ffffff` (pure white, reserved for high-contrast signal fills).
 
 ### Shared 10-Step OKLCH Ramp Recipe
+
 Every derived family applies this lightness, chroma multiplier, and normalized hue curve (`-0.5` at step `50` through `0` at step `500` to `+0.5` at step `900`, multiplied by `--shade--<family>--shift`):
 
 | Step | `--ramp--lightness--*` | `--ramp--chroma--*` | `--ramp--hue--*` (× `--shift`) |
@@ -36,7 +38,9 @@ Every derived family applies this lightness, chroma multiplier, and normalized h
 | `900` | `0.19` | `0.55` | `+0.5` |
 
 ### Derived Shade Steps (`olo.system`)
+
 Generated automatically for all five families across steps `50`–`900`:
+
 - `--shade--neutral--50` … `--shade--neutral--900`
 - `--shade--base--50` … `--shade--base--900`
 - `--shade--structure--50` … `--shade--structure--900`
@@ -52,6 +56,7 @@ You can still override any individual step directly in your theme (e.g. `--shade
 All semantic tokens use native `light-dark()` and respond automatically to `color-scheme`. Components should reference **only** these tokens.
 
 ### Surface
+
 | Property | Light Default | Dark Default | Usage |
 | :--- | :--- | :--- | :--- |
 | `--color--surface--canvas` | `--shade--base--50` | `--shade--structure--900` | Primary page background |
@@ -61,6 +66,7 @@ All semantic tokens use native `light-dark()` and respond automatically to `colo
 | `--color--surface--elevated` | `--shade--structure--50` | `--shade--structure--800` | Elevated bars, headers, menus |
 
 ### Text
+
 | Property | Light Default | Dark Default | Usage |
 | :--- | :--- | :--- | :--- |
 | `--color--text--headline` | `--shade--structure--900` | `--shade--neutral--100` | Display titles and headings |
@@ -70,6 +76,7 @@ All semantic tokens use native `light-dark()` and respond automatically to `colo
 | `--color--text--on-interactive` | `--shade--white` | `--shade--white` | Text on primary interactive fills |
 
 ### Structure
+
 | Property | Light Default | Dark Default | Usage |
 | :--- | :--- | :--- | :--- |
 | `--color--structure--border--100` | `--shade--structure--200` | `--shade--base--500` | Subtle hairlines and dividers |
@@ -78,6 +85,7 @@ All semantic tokens use native `light-dark()` and respond automatically to `colo
 | `--color--structure--shadow` | `--shade--structure--50` | `--shade--structure--800` | Hard-edged offset shadow fill |
 
 ### Interactive
+
 | Property | Light Default | Dark Default | Usage |
 | :--- | :--- | :--- | :--- |
 | `--color--interactive--primary` | `--shade--signal--500` | `--shade--signal--500` | Primary actions, links, active markers |

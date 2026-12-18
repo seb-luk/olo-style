@@ -39,6 +39,7 @@ Complete reference of all customizable properties, fluid baseline-snapped roles,
 Every role exposes a bundled `font` shorthand (`--text--<role>`), plus individual `--size`, `--leading` (snapped to `--grid--unit` via `round(up, ...)`), and heading margin tokens.
 
 ### Bundled Role Shorthands (`font: var(--text--<role>);`)
+
 | Token | Size Range | Baseline-Snapped Leading | Weight |
 | :--- | :--- | :--- | :--- |
 | `--text--title` | `36px → 64px` | `40px → 72px` (4px steps, rounded to nearest) | `--text--weight--300` |
@@ -56,6 +57,7 @@ Every role exposes a bundled `font` shorthand (`--text--<role>`), plus individua
 | `--text--code` | `14px` | `24px` | `--text--weight--200` (mono) |
 
 ### Heading Margin Tokens (Step up at `--lg`)
+
 | Role | Below `--lg` (Top / Bottom) | From `--lg` up (Top / Bottom) |
 | :--- | :--- | :--- |
 | `--text--title--margin-{top,bottom}` | `64px / 20px` | `112px / 32px` |
@@ -66,6 +68,7 @@ Every role exposes a bundled `font` shorthand (`--text--<role>`), plus individua
 | `--text--head5--margin-{top,bottom}` | `32px / 8px` | `32px / 8px` |
 
 ### Additional Semantic Tokens
+
 `--text--family--base`, `--text--family--mono`, `--text--weight--100`, `--text--weight--200`, `--text--weight--300`, `--text--weight--strong` (constant 600, used by body-strong and `<strong>`), `--text--tracking--tight`, `--text--tracking--wide`, `--text--tracking--heading` (`0.02em`, applied to `h1`–`h5` and the `.t-title`, `.t-h1`–`.t-h5`, `.t-h1-tagline` utilities).
 
 ---
@@ -73,6 +76,7 @@ Every role exposes a bundled `font` shorthand (`--text--<role>`), plus individua
 ## 3. Utility Classes (`olo.utilities`)
 
 ### Role Classes
+
 | Class | Applies |
 | :--- | :--- |
 | `.t-title` | `font: var(--text--title)`, headline color, `hyphens: none` |
@@ -87,6 +91,7 @@ Every role exposes a bundled `font` shorthand (`--text--<role>`), plus individua
 | `.t-code` | Monospace code shorthand |
 
 ### Modifiers & Scopes
+
 | Class | Effect |
 | :--- | :--- |
 | `.t-tabular` | `font-variant-numeric: tabular-nums` (metrics, dates, tables) |
