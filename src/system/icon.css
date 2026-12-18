@@ -1,0 +1,13 @@
+:root {
+  /* Semantic icon tokens */
+  --icon--size--inline: 1em;
+  --icon--size--control: var(--glyph--size--100);
+  --icon--size--feature: var(--glyph--size--200);
+  --icon--size--large: var(--glyph--size--300);
+
+  --icon--stroke--thin: var(--glyph--stroke--100);
+  --icon--stroke: var(--glyph--stroke--200);
+  --icon--stroke--bold: var(--glyph--stroke--300);
+
+  --icon--color: currentColor;
+}

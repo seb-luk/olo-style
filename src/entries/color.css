@@ -1,0 +1,5 @@
+@layer olo.reset, olo.primitives, olo.system, olo.elements, olo.objects, olo.utilities;
+
+@import url("../primitives/color.css") layer(olo.primitives);
+@import url("../system/color.css") layer(olo.system);
+@import url("../utilities/color.css") layer(olo.utilities);

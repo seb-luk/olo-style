@@ -1,0 +1,124 @@
+@property --_page-w {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 100vw;
+}
+
+@property --_inner {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+@property --_col-w {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+@property --_gap {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 24px;
+}
+
+@property --_margin {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 24px;
+}
+
+:root {
+  /* Active responsive grid inputs */
+  --_cols: var(--grid--columns--sm);
+  --_gap: var(--grid--gap--sm);
+  --_margin: var(--grid--margin--sm);
+
+  /* Fallback global grid calculation on :root (upgraded to 100cqi inside .olo-root) */
+  --_page-w: 100vw;
+  --_inner: min(var(--_page-w) - 2 * var(--_margin), var(--grid--max--100));
+  --_col-w: calc((var(--_inner) - (var(--_cols) - 1) * var(--_gap)) / var(--_cols));
+
+  /* Semantic layout tokens */
+  --layout--unit: var(--grid--unit);
+  --layout--macro: var(--grid--macro);
+  --layout--gutter: var(--_gap);
+  --layout--margin: var(--_margin);
+  --layout--content: var(--_inner);
+  --layout--column: var(--_col-w);
+  --layout--measure: 64ch;
+
+  /* Semantic geometry tokens */
+  --layout--radius--100: var(--grid--radius--100);
+  --layout--radius--focus: var(--grid--radius--200);
+  --layout--radius--pill: var(--grid--radius--900);
+  --layout--shadow--offset: -8px 8px 0 0
+    var(--color--structure--shadow, color-mix(in oklch, currentColor 12%, transparent));
+
+  /* Semantic spacing scale (strict multiples of --grid--unit = 4px) */
+  --space--100: var(--grid--unit); /* 4px */
+  --space--200: calc(var(--grid--unit) * 2); /* 8px */
+  --space--300: calc(var(--grid--unit) * 3); /* 12px */
+  --space--400: calc(var(--grid--unit) * 4); /* 16px */
+  --space--500: calc(var(--grid--unit) * 5); /* 20px */
+  --space--600: calc(var(--grid--unit) * 6); /* 24px (macro module) */
+  --space--700: calc(var(--grid--unit) * 8); /* 32px */
+  --space--800: calc(var(--grid--unit) * 12); /* 48px */
+  --space--900: calc(var(--grid--unit) * 16); /* 64px */
+  --space--1000: calc(var(--grid--unit) * 24); /* 96px */
+
+  /* Role-based spacing */
+  --space--stack--100: var(--space--200);
+  --space--stack--200: var(--space--400);
+  --space--stack--300: var(--space--600);
+  --space--stack--400: var(--space--800);
+
+  --space--inline--100: var(--space--200);
+  --space--inline--200: var(--space--400);
+  --space--inline--300: var(--space--600);
+
+  --space--section: var(--space--800);
+
+  /* Semantic motion */
+  --layout--duration--100: var(--motion--duration--100);
+  --layout--duration--200: var(--motion--duration--200);
+  --layout--ease--100: var(--motion--ease--100);
+}
+
+/* Container-measured page root: excludes scrollbars via 100cqi */
+:where(.olo-root) {
+  container: page / inline-size;
+}
+
+/* An element can't measure itself with cqi, so the children resolve the grid and pass it on as fixed lengths.
+   The --layout--* tokens are repeated because the values from :root are already computed. */
+:where(.olo-root > *) {
+  --_page-w: 100cqi;
+  --_inner: min(var(--_page-w) - 2 * var(--_margin), var(--grid--max--100));
+  --_col-w: calc((var(--_inner) - (var(--_cols) - 1) * var(--_gap)) / var(--_cols));
+  --layout--content: var(--_inner);
+  --layout--column: var(--_col-w);
+}
+
+/* 100cqi is the content box, so add the canvas padding back when both classes share an element */
+:where(.olo-root.l-canvas > *) {
+  --_page-w: calc(100cqi + 2 * var(--_margin));
+}
+
+@media (--md) {
+  :root {
+    --_cols: var(--grid--columns--md);
+    --_gap: var(--grid--gap--md);
+    --_margin: var(--grid--margin--md);
+    --space--section: var(--space--900);
+  }
+}
+
+@media (--lg) {
+  :root {
+    --_cols: var(--grid--columns--lg);
+    --_gap: var(--grid--gap--lg);
+    --_margin: var(--grid--margin--lg);
+    --space--section: var(--space--1000);
+  }
+}

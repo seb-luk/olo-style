@@ -1,0 +1,90 @@
+body {
+  font: var(--text--body);
+  color: var(--color--text--primary);
+  background-color: var(--color--surface--canvas);
+  widows: 3;
+  orphans: 3;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: var(--color--text--headline);
+  letter-spacing: var(--text--tracking--heading);
+  margin-block: 0;
+}
+
+h1 {
+  font: var(--text--head1);
+  hyphens: none;
+}
+
+h2 {
+  font: var(--text--head2);
+  hyphens: none;
+}
+
+h3 {
+  font: var(--text--head3);
+}
+
+h4 {
+  font: var(--text--head4);
+}
+
+h5 {
+  font: var(--text--head5);
+}
+
+p {
+  margin-block: 0;
+}
+
+strong,
+b {
+  font-weight: var(--text--weight--strong);
+}
+
+small {
+  font: var(--text--marginalia);
+}
+
+code,
+kbd,
+samp,
+pre {
+  font: var(--text--code);
+}
+
+a {
+  color: var(--color--text--primary);
+  text-decoration-line: underline;
+  text-decoration-color: var(--color--interactive--primary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition:
+    color var(--layout--duration--100) var(--layout--ease--100),
+    text-decoration-color var(--layout--duration--100) var(--layout--ease--100);
+}
+
+a:hover {
+  color: var(--color--interactive--primary);
+}
+
+a:active {
+  color: var(--color--interactive--primary--active);
+}
+
+:where(a:any-link, button, summary, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--color--interactive--focus);
+  outline-offset: 3px;
+  border-radius: var(--layout--radius--focus);
+}
+
+hr {
+  border: 0;
+  border-block-start: 1px solid var(--color--structure--border--100);
+  margin-block: var(--space--600);
+}

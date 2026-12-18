@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" role="img" fill="none">
+  <title>Rotate 360 degrees</title>
+  <path d="M5.2 12.6C3.5 11.9 2.5 10.9 2.5 9.8C2.5 7.6 5.86 5.8 10 5.8C14.14 5.8 17.5 7.6 17.5 9.8C17.5 11.75 14.8 13.35 11.2 13.7" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  <polygon points="11.6 11.4 7.4 13.7 11.6 16" fill="currentColor" stroke="currentColor" stroke-width="0.9" stroke-linejoin="round" />
+</svg>

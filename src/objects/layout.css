@@ -1,0 +1,107 @@
+/* Page canvas with outer margin */
+:where(.l-canvas) {
+  display: block;
+  padding: var(--layout--margin);
+  background-color: var(--color--surface--canvas, transparent);
+}
+
+/* Centered inner content width */
+:where(.l-content) {
+  inline-size: 100%;
+  max-inline-size: var(--layout--content);
+  margin-inline: auto;
+}
+
+/* Optional CSS Grid aligned to the global column tokens */
+:where(.l-grid) {
+  --_grid-cols: var(--cols, var(--_cols));
+  display: grid;
+  grid-template-columns: repeat(var(--_grid-cols), minmax(0, 1fr));
+  gap: var(--gap, var(--layout--gutter));
+}
+
+@media (--md) {
+  :where(.l-grid) {
+    --_grid-cols: var(--cols--md, var(--cols, var(--_cols)));
+  }
+}
+
+@media (--lg) {
+  :where(.l-grid) {
+    --_grid-cols: var(--cols--lg, var(--cols--md, var(--cols, var(--_cols))));
+  }
+}
+
+/* Vertical stack */
+:where(.l-stack) {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap, var(--space--stack--200));
+}
+
+/* Wrapping horizontal cluster */
+:where(.l-cluster) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--gap, var(--space--inline--200));
+}
+
+/* Intrinsic sidebar layout */
+:where(.l-sidebar) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap, var(--layout--gutter));
+}
+
+:where(.l-sidebar > :first-child) {
+  flex-basis: var(--side, 16rem);
+  flex-grow: 1;
+}
+
+:where(.l-sidebar > :last-child) {
+  flex-basis: 0;
+  flex-grow: 999;
+  min-inline-size: var(--min, 50%);
+}
+
+/* Intrinsic switcher (horizontal -> vertical below --switch) */
+:where(.l-switcher) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap, var(--layout--gutter));
+}
+
+:where(.l-switcher > *) {
+  flex-grow: 1;
+  flex-basis: calc((var(--switch, 40rem) - 100%) * 999);
+}
+
+/* Measure-constrained center */
+:where(.l-center) {
+  box-sizing: content-box;
+  margin-inline: auto;
+  max-inline-size: var(--measure, var(--layout--measure));
+}
+
+/* Full-height cover */
+:where(.l-cover) {
+  display: flex;
+  flex-direction: column;
+  min-block-size: var(--min-height, 100svb);
+  gap: var(--gap, var(--space--stack--300));
+}
+
+/* Horizontal scroll reel */
+:where(.l-reel) {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: var(--gap, var(--layout--gutter));
+  scroll-snap-type: x proximity;
+}
+
+:where(.l-reel > *) {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+}

@@ -1,0 +1,80 @@
+/* Base icon utility — supports both CSS mask (<span class="i i-arrow-right">) and SVG sprite (<svg class="i"><use href="..."/></svg>) */
+:where(.i) {
+  display: inline-block;
+  inline-size: var(--_icon-size, var(--icon--size--inline));
+  block-size: var(--_icon-size, var(--icon--size--inline));
+  flex-shrink: 0;
+  vertical-align: -0.125em;
+  color: var(--icon--color);
+}
+
+:where(.i:not(svg)) {
+  background-color: currentColor;
+  mask: var(--_icon) center / contain no-repeat;
+}
+
+/* Forced colors (e.g. Windows high contrast) reset background-color, which would erase mask icons.
+   Opt the glyph out of adjustment and paint it with the matching system color instead. */
+@media (forced-colors: active) {
+  :where(.i:not(svg)) {
+    forced-color-adjust: none;
+    background-color: CanvasText;
+  }
+
+  :where(:any-link .i:not(svg)) {
+    background-color: LinkText;
+  }
+
+  :where(button .i:not(svg)) {
+    background-color: ButtonText;
+  }
+
+  :where(button:disabled .i:not(svg)) {
+    background-color: GrayText;
+  }
+}
+
+/* Size utilities (aligned to 4px grid) */
+:where(.i-sm) {
+  --_icon-size: var(--icon--size--control);
+}
+
+:where(.i-md) {
+  --_icon-size: var(--icon--size--feature);
+}
+
+:where(.i-lg) {
+  --_icon-size: var(--icon--size--large);
+}
+
+/* Stroke utilities (for SVG sprite icons) */
+:where(.i-stroke-thin) {
+  --icon--stroke: var(--icon--stroke--thin);
+}
+
+:where(.i-stroke-bold) {
+  --icon--stroke: var(--icon--stroke--bold);
+}
+
+/* Icon + text alignment helper */
+:where(.i-text) {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space--inline--100);
+}
+
+/* Directional mirroring in RTL */
+:where(.i-flip-rtl:dir(rtl)) {
+  transform: scaleX(-1);
+}
+
+/* Rotation utility */
+:where(.i-spin) {
+  animation: olo-spin 1s linear infinite;
+}
+
+@keyframes olo-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

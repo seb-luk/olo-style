@@ -1,0 +1,60 @@
+:root {
+  /* 5 base color anchors + per-family hue-shift arc (degrees from step 50 to 900) */
+  --shade--neutral: #6b7280;
+  --shade--neutral--shift: 0;
+
+  --shade--base: #f5f5f4;
+  --shade--base--shift: 0;
+
+  --shade--structure: #334155;
+  --shade--structure--shift: 16;
+
+  --shade--accent: #0ea5a4;
+  --shade--accent--shift: 24;
+
+  --shade--signal: #dc2626;
+  --shade--signal--shift: -16;
+
+  --shade--white: #ffffff;
+
+  /* Shared 10-step OKLCH ramp recipe (normalized hue curve -0.5 -> +0.5 multiplied by --shade--*--shift) */
+  --ramp--lightness--50: 0.97;
+  --ramp--chroma--50: 0.14;
+  --ramp--hue--50: -0.5;
+
+  --ramp--lightness--100: 0.93;
+  --ramp--chroma--100: 0.24;
+  --ramp--hue--100: -0.4;
+
+  --ramp--lightness--200: 0.86;
+  --ramp--chroma--200: 0.45;
+  --ramp--hue--200: -0.3;
+
+  --ramp--lightness--300: 0.77;
+  --ramp--chroma--300: 0.7;
+  --ramp--hue--300: -0.2;
+
+  --ramp--lightness--400: 0.68;
+  --ramp--chroma--400: 0.9;
+  --ramp--hue--400: -0.1;
+
+  --ramp--lightness--500: 0.58;
+  --ramp--chroma--500: 1;
+  --ramp--hue--500: 0;
+
+  --ramp--lightness--600: 0.48;
+  --ramp--chroma--600: 0.95;
+  --ramp--hue--600: 0.12;
+
+  --ramp--lightness--700: 0.39;
+  --ramp--chroma--700: 0.85;
+  --ramp--hue--700: 0.25;
+
+  --ramp--lightness--800: 0.29;
+  --ramp--chroma--800: 0.7;
+  --ramp--hue--800: 0.38;
+
+  --ramp--lightness--900: 0.19;
+  --ramp--chroma--900: 0.55;
+  --ramp--hue--900: 0.5;
+}

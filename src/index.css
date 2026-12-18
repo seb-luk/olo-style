@@ -1,0 +1,25 @@
+@layer olo.reset, olo.primitives, olo.system, olo.elements, olo.objects, olo.utilities;
+
+@import url("./generated/breakpoints.css");
+
+@import url("./reset.css") layer(olo.reset);
+
+@import url("./primitives/layout.css") layer(olo.primitives);
+@import url("./primitives/color.css") layer(olo.primitives);
+@import url("./primitives/type.css") layer(olo.primitives);
+@import url("./primitives/icon.css") layer(olo.primitives);
+
+@import url("./system/layout.css") layer(olo.system);
+@import url("./system/color.css") layer(olo.system);
+@import url("./system/type.css") layer(olo.system);
+@import url("./system/icon.css") layer(olo.system);
+
+@import url("./elements.css") layer(olo.elements);
+
+@import url("./objects/layout.css") layer(olo.objects);
+
+@import url("./utilities/layout.css") layer(olo.utilities);
+@import url("./utilities/color.css") layer(olo.utilities);
+@import url("./utilities/type.css") layer(olo.utilities);
+@import url("./utilities/icon.css") layer(olo.utilities);
+@import url("./generated/icons.css") layer(olo.utilities);

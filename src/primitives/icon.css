@@ -1,0 +1,11 @@
+:root {
+  /* Optical icon sizes aligned to the 4px base module */
+  --glyph--size--100: 1rem;
+  --glyph--size--200: 1.25rem;
+  --glyph--size--300: 1.5rem;
+
+  /* Architectural stroke weights */
+  --glyph--stroke--100: 1.5px;
+  --glyph--stroke--200: 2px;
+  --glyph--stroke--300: 2.5px;
+}

@@ -1,0 +1,76 @@
+{
+  "name": "olo-style",
+  "version": "0.0.1",
+  "description": "Layered, zero-dependency CSS UI foundation for layout, color, typography, and iconography",
+  "license": "MIT",
+  "author": "Sebastian Luksic",
+  "keywords": [
+    "css",
+    "css-framework",
+    "design-tokens",
+    "cascade-layers",
+    "oklch",
+    "dark-mode",
+    "grid",
+    "typography",
+    "icons",
+    "zero-dependencies"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "main": "./dist/index.css",
+  "style": "./dist/index.css",
+  "exports": {
+    ".": {
+      "style": "./dist/index.css",
+      "default": "./dist/index.css"
+    },
+    "./src": {
+      "style": "./src/index.css",
+      "default": "./src/index.css"
+    },
+    "./layout": {
+      "style": "./dist/layout.css",
+      "default": "./dist/layout.css"
+    },
+    "./color": {
+      "style": "./dist/color.css",
+      "default": "./dist/color.css"
+    },
+    "./type": {
+      "style": "./dist/type.css",
+      "default": "./dist/type.css"
+    },
+    "./icon": {
+      "style": "./dist/icon.css",
+      "default": "./dist/icon.css"
+    },
+    "./icons.svg": "./dist/icons.svg",
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seb-luk/olo-style.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seb-luk/olo-style/issues"
+  },
+  "homepage": "https://github.com/seb-luk/olo-style#readme",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "lint:tokens": "node scripts/lint-tokens.mjs",
+    "build": "node scripts/generate.mjs && vite build",
+    "test": "npm run lint:tokens && node --test scripts/bundles.spec.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "vite": "^8.3.0"
+  }
+}

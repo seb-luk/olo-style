@@ -1,0 +1,153 @@
+/* Role utilities */
+:where(.t-title) {
+  font: var(--text--title);
+  letter-spacing: var(--text--tracking--heading);
+  color: var(--color--text--headline, inherit);
+  hyphens: none;
+}
+
+:where(.t-title-tagline) {
+  font: var(--text--title-tagline);
+  color: var(--color--text--primary, inherit);
+}
+
+:where(.t-h1) {
+  font: var(--text--head1);
+  letter-spacing: var(--text--tracking--heading);
+  color: var(--color--text--headline, inherit);
+  hyphens: none;
+}
+
+:where(.t-h1-tagline) {
+  font: var(--text--head1-tagline);
+  letter-spacing: var(--text--tracking--heading);
+  color: var(--color--text--primary, inherit);
+}
+
+:where(.t-h2) {
+  font: var(--text--head2);
+  letter-spacing: var(--text--tracking--heading);
+  color: var(--color--text--headline, inherit);
+  hyphens: none;
+}
+
+:where(.t-h2-tagline) {
+  font: var(--text--head2-tagline);
+  color: var(--color--text--primary, inherit);
+}
+
+:where(.t-h3) {
+  font: var(--text--head3);
+  letter-spacing: var(--text--tracking--heading);
+  color: var(--color--text--headline, inherit);
+}
+
+:where(.t-h4) {
+  font: var(--text--head4);
+  letter-spacing: var(--text--tracking--heading);
+  color: var(--color--text--headline, inherit);
+}
+
+:where(.t-h5) {
+  font: var(--text--head5);
+  letter-spacing: var(--text--tracking--heading);
+  color: var(--color--text--headline, inherit);
+}
+
+:where(.t-body) {
+  font: var(--text--body);
+}
+
+:where(.t-body-strong) {
+  font: var(--text--body-strong);
+}
+
+:where(.t-marginalia) {
+  font: var(--text--marginalia);
+  color: var(--color--text--secondary, inherit);
+}
+
+:where(.t-code) {
+  font: var(--text--code);
+}
+
+/* Modifiers */
+:where(.t-tabular) {
+  font-variant-numeric: tabular-nums;
+}
+
+:where(.t-measure) {
+  max-inline-size: var(--layout--measure);
+}
+
+:where(.t-balance) {
+  text-wrap: balance;
+}
+
+:where(.t-pretty) {
+  text-wrap: pretty;
+}
+
+:where(.t-upper) {
+  text-transform: uppercase;
+  letter-spacing: var(--text--tracking--wide);
+}
+
+:where(.t-hyphens) {
+  hyphens: auto;
+}
+
+:where(.t-no-hyphens) {
+  hyphens: none;
+}
+
+:where(.t-truncate) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+:where(.t-clamp) {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--lines, 3);
+}
+
+/* Prose scope for raw editorial HTML */
+:where(.t-prose) > :where(p, ul, ol, blockquote) {
+  max-inline-size: var(--layout--measure);
+}
+
+:where(.t-prose) > :where(p, ul, ol) + :where(p, ul, ol) {
+  margin-block-start: var(--space--600);
+}
+
+:where(.t-prose) > :where(h1) {
+  margin-block-start: var(--text--head1--margin-top);
+  margin-block-end: var(--text--head1--margin-bottom);
+}
+
+:where(.t-prose) > :where(h2) {
+  margin-block-start: var(--text--head2--margin-top);
+  margin-block-end: var(--text--head2--margin-bottom);
+}
+
+:where(.t-prose) > :where(h3) {
+  margin-block-start: var(--text--head3--margin-top);
+  margin-block-end: var(--text--head3--margin-bottom);
+}
+
+:where(.t-prose) > :where(h4) {
+  margin-block-start: var(--text--head4--margin-top);
+  margin-block-end: var(--text--head4--margin-bottom);
+}
+
+:where(.t-prose) > :where(h5) {
+  margin-block-start: var(--text--head5--margin-top);
+  margin-block-end: var(--text--head5--margin-bottom);
+}
+
+:where(.t-prose) > :where(:first-child) {
+  margin-block-start: 0;
+}

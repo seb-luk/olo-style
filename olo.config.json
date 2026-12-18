@@ -1,0 +1,13 @@
+{
+  "breakpoints": {
+    "sm": "480px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1440px"
+  },
+  "icons": {
+    "sourceDir": "icons",
+    "generatedCss": "src/generated/icons.css",
+    "generatedSprite": "src/generated/icons.svg"
+  }
+}

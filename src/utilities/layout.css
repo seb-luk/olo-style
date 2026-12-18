@@ -1,0 +1,119 @@
+/* Global column-width utility (usable anywhere without a grid container) */
+:where(.l-w) {
+  --_span: var(--span, var(--_cols));
+  inline-size: calc(var(--layout--column) * var(--_span) + var(--layout--gutter) * (var(--_span) - 1));
+  max-inline-size: 100%;
+}
+
+/* Global column-offset utility */
+:where(.l-offset) {
+  --_offset: var(--offset, 0);
+  margin-inline-start: calc((var(--layout--column) + var(--layout--gutter)) * var(--_offset));
+}
+
+/* CSS Grid item placement (inside .l-grid) */
+:where(.l-col) {
+  --_span: var(--span, var(--_cols));
+  --_start: var(--start, auto);
+  grid-column: var(--_start) / span var(--_span);
+}
+
+@media (--md) {
+  :where(.l-w),
+  :where(.l-col) {
+    --_span: var(--span--md, var(--span, var(--_cols)));
+  }
+
+  :where(.l-offset) {
+    --_offset: var(--offset--md, var(--offset, 0));
+  }
+
+  :where(.l-col) {
+    --_start: var(--start--md, var(--start, auto));
+  }
+}
+
+@media (--lg) {
+  :where(.l-w),
+  :where(.l-col) {
+    --_span: var(--span--lg, var(--span--md, var(--span, var(--_cols))));
+  }
+
+  :where(.l-offset) {
+    --_offset: var(--offset--lg, var(--offset--md, var(--offset, 0)));
+  }
+
+  :where(.l-col) {
+    --_start: var(--start--lg, var(--start--md, var(--start, auto)));
+  }
+}
+
+/* Fixed layout utilities */
+:where(.l-full) {
+  inline-size: 100%;
+}
+
+:where(.l-bleed) {
+  inline-size: var(--_page-w);
+  margin-inline: calc(50% - var(--_page-w) / 2);
+}
+
+:where(.l-frame) {
+  border: 1px solid var(--color--structure--border--100, currentColor);
+  border-radius: var(--layout--radius--100);
+}
+
+:where(.l-elevated) {
+  border-radius: var(--layout--radius--100);
+  box-shadow: var(--layout--shadow--offset);
+}
+
+/* Visibility */
+:where(.hidden) {
+  display: none;
+}
+
+:where(.visually-hidden:not(:focus-within, :active)) {
+  position: absolute;
+  clip-path: inset(50%);
+  overflow: hidden;
+  inline-size: 1px;
+  block-size: 1px;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+@media (--sm) {
+  :where(.hidden--sm) {
+    display: none;
+  }
+}
+
+@media (--md) {
+  :where(.hidden--md) {
+    display: none;
+  }
+}
+
+@media (--lg) {
+  :where(.hidden--lg) {
+    display: none;
+  }
+}
+
+/* Baseline rhythm overlay for debugging */
+:where(.debug-baseline) {
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      color-mix(in oklch, var(--color--interactive--focus, currentColor) 28%, transparent) 0 1px,
+      transparent 1px var(--layout--macro)
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      color-mix(in oklch, var(--color--structure--border--200, currentColor) 22%, transparent) 0 1px,
+      transparent 1px var(--layout--unit)
+    );
+}
