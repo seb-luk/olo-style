@@ -4,11 +4,11 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   const pkgRoot = import.meta.dirname;
-  const outDir = process.env['NX_WORKSPACE_ROOT'] ? '../../dist/packages/olo-style' : './dist';
+  const outDir = process.env.NX_WORKSPACE_ROOT ? '../../dist/packages/olo-style' : './dist';
 
   return {
     root: pkgRoot,
-    cacheDir: process.env['NX_WORKSPACE_ROOT'] ? '../../node_modules/.vite/packages/olo-style' : './node_modules/.vite',
+    cacheDir: process.env.NX_WORKSPACE_ROOT ? '../../node_modules/.vite/packages/olo-style' : './node_modules/.vite',
     css: {
       transformer: 'lightningcss',
       lightningcss: {
