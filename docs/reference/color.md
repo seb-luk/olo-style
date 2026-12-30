@@ -37,6 +37,21 @@ Every derived family applies this lightness, chroma multiplier, and normalized h
 | `800` | `0.29` | `0.70` | `+0.38` |
 | `900` | `0.19` | `0.55` | `+0.5` |
 
+### Chroma Steps per Family
+
+The recipe takes chroma out of the light steps, which suits quiet surfaces. If a color should stay fresh when it is light, give its family its own multipliers with `--shade--<family>--chroma--<step>`. Every step is optional and falls back to `--ramp--chroma--<step>`:
+
+```css
+:root {
+  --shade--base: oklch(0.58 0.15 136); /* the hue of step 500 */
+  --shade--base--shift: 76;
+  --shade--base--chroma--200: 0.9; /* instead of 0.45 */
+  --shade--base--chroma--300: 1; /* instead of 0.7 */
+}
+```
+
+The anchor's hue is that of step `500`, however light the anchor itself is. For a fresh light color, choose the anchor by how step `500` should look.
+
 ### Derived Shade Steps (`olo.system`)
 
 Generated automatically for all five families across steps `50`–`900`:

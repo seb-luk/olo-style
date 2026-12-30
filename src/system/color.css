@@ -3,211 +3,260 @@
 
   /* Derived hue-shifted ramps: neutral */
   --shade--neutral--50: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--50) calc(c * var(--ramp--chroma--50))
+    from var(--shade--neutral) var(--ramp--lightness--50)
+      calc(c * var(--shade--neutral--chroma--50, var(--ramp--chroma--50)))
       calc(h + var(--ramp--hue--50) * var(--shade--neutral--shift))
   );
   --shade--neutral--100: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--100) calc(c * var(--ramp--chroma--100))
+    from var(--shade--neutral) var(--ramp--lightness--100)
+      calc(c * var(--shade--neutral--chroma--100, var(--ramp--chroma--100)))
       calc(h + var(--ramp--hue--100) * var(--shade--neutral--shift))
   );
   --shade--neutral--200: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--200) calc(c * var(--ramp--chroma--200))
+    from var(--shade--neutral) var(--ramp--lightness--200)
+      calc(c * var(--shade--neutral--chroma--200, var(--ramp--chroma--200)))
       calc(h + var(--ramp--hue--200) * var(--shade--neutral--shift))
   );
   --shade--neutral--300: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--300) calc(c * var(--ramp--chroma--300))
+    from var(--shade--neutral) var(--ramp--lightness--300)
+      calc(c * var(--shade--neutral--chroma--300, var(--ramp--chroma--300)))
       calc(h + var(--ramp--hue--300) * var(--shade--neutral--shift))
   );
   --shade--neutral--400: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--400) calc(c * var(--ramp--chroma--400))
+    from var(--shade--neutral) var(--ramp--lightness--400)
+      calc(c * var(--shade--neutral--chroma--400, var(--ramp--chroma--400)))
       calc(h + var(--ramp--hue--400) * var(--shade--neutral--shift))
   );
   --shade--neutral--500: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--500) calc(c * var(--ramp--chroma--500))
+    from var(--shade--neutral) var(--ramp--lightness--500)
+      calc(c * var(--shade--neutral--chroma--500, var(--ramp--chroma--500)))
       calc(h + var(--ramp--hue--500) * var(--shade--neutral--shift))
   );
   --shade--neutral--600: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--600) calc(c * var(--ramp--chroma--600))
+    from var(--shade--neutral) var(--ramp--lightness--600)
+      calc(c * var(--shade--neutral--chroma--600, var(--ramp--chroma--600)))
       calc(h + var(--ramp--hue--600) * var(--shade--neutral--shift))
   );
   --shade--neutral--700: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--700) calc(c * var(--ramp--chroma--700))
+    from var(--shade--neutral) var(--ramp--lightness--700)
+      calc(c * var(--shade--neutral--chroma--700, var(--ramp--chroma--700)))
       calc(h + var(--ramp--hue--700) * var(--shade--neutral--shift))
   );
   --shade--neutral--800: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--800) calc(c * var(--ramp--chroma--800))
+    from var(--shade--neutral) var(--ramp--lightness--800)
+      calc(c * var(--shade--neutral--chroma--800, var(--ramp--chroma--800)))
       calc(h + var(--ramp--hue--800) * var(--shade--neutral--shift))
   );
   --shade--neutral--900: oklch(
-    from var(--shade--neutral) var(--ramp--lightness--900) calc(c * var(--ramp--chroma--900))
+    from var(--shade--neutral) var(--ramp--lightness--900)
+      calc(c * var(--shade--neutral--chroma--900, var(--ramp--chroma--900)))
       calc(h + var(--ramp--hue--900) * var(--shade--neutral--shift))
   );
 
   /* Derived hue-shifted ramps: base (canvas & highlight surfaces) */
   --shade--base--50: oklch(
-    from var(--shade--base) var(--ramp--lightness--50) calc(c * var(--ramp--chroma--50))
+    from var(--shade--base) var(--ramp--lightness--50) calc(c * var(--shade--base--chroma--50, var(--ramp--chroma--50)))
       calc(h + var(--ramp--hue--50) * var(--shade--base--shift))
   );
   --shade--base--100: oklch(
-    from var(--shade--base) var(--ramp--lightness--100) calc(c * var(--ramp--chroma--100))
+    from var(--shade--base) var(--ramp--lightness--100)
+      calc(c * var(--shade--base--chroma--100, var(--ramp--chroma--100)))
       calc(h + var(--ramp--hue--100) * var(--shade--base--shift))
   );
   --shade--base--200: oklch(
-    from var(--shade--base) var(--ramp--lightness--200) calc(c * var(--ramp--chroma--200))
+    from var(--shade--base) var(--ramp--lightness--200)
+      calc(c * var(--shade--base--chroma--200, var(--ramp--chroma--200)))
       calc(h + var(--ramp--hue--200) * var(--shade--base--shift))
   );
   --shade--base--300: oklch(
-    from var(--shade--base) var(--ramp--lightness--300) calc(c * var(--ramp--chroma--300))
+    from var(--shade--base) var(--ramp--lightness--300)
+      calc(c * var(--shade--base--chroma--300, var(--ramp--chroma--300)))
       calc(h + var(--ramp--hue--300) * var(--shade--base--shift))
   );
   --shade--base--400: oklch(
-    from var(--shade--base) var(--ramp--lightness--400) calc(c * var(--ramp--chroma--400))
+    from var(--shade--base) var(--ramp--lightness--400)
+      calc(c * var(--shade--base--chroma--400, var(--ramp--chroma--400)))
       calc(h + var(--ramp--hue--400) * var(--shade--base--shift))
   );
   --shade--base--500: oklch(
-    from var(--shade--base) var(--ramp--lightness--500) calc(c * var(--ramp--chroma--500))
+    from var(--shade--base) var(--ramp--lightness--500)
+      calc(c * var(--shade--base--chroma--500, var(--ramp--chroma--500)))
       calc(h + var(--ramp--hue--500) * var(--shade--base--shift))
   );
   --shade--base--600: oklch(
-    from var(--shade--base) var(--ramp--lightness--600) calc(c * var(--ramp--chroma--600))
+    from var(--shade--base) var(--ramp--lightness--600)
+      calc(c * var(--shade--base--chroma--600, var(--ramp--chroma--600)))
       calc(h + var(--ramp--hue--600) * var(--shade--base--shift))
   );
   --shade--base--700: oklch(
-    from var(--shade--base) var(--ramp--lightness--700) calc(c * var(--ramp--chroma--700))
+    from var(--shade--base) var(--ramp--lightness--700)
+      calc(c * var(--shade--base--chroma--700, var(--ramp--chroma--700)))
       calc(h + var(--ramp--hue--700) * var(--shade--base--shift))
   );
   --shade--base--800: oklch(
-    from var(--shade--base) var(--ramp--lightness--800) calc(c * var(--ramp--chroma--800))
+    from var(--shade--base) var(--ramp--lightness--800)
+      calc(c * var(--shade--base--chroma--800, var(--ramp--chroma--800)))
       calc(h + var(--ramp--hue--800) * var(--shade--base--shift))
   );
   --shade--base--900: oklch(
-    from var(--shade--base) var(--ramp--lightness--900) calc(c * var(--ramp--chroma--900))
+    from var(--shade--base) var(--ramp--lightness--900)
+      calc(c * var(--shade--base--chroma--900, var(--ramp--chroma--900)))
       calc(h + var(--ramp--hue--900) * var(--shade--base--shift))
   );
 
   /* Derived hue-shifted ramps: structure (structural ink, borders & dark canvas) */
   --shade--structure--50: oklch(
-    from var(--shade--structure) var(--ramp--lightness--50) calc(c * var(--ramp--chroma--50))
+    from var(--shade--structure) var(--ramp--lightness--50)
+      calc(c * var(--shade--structure--chroma--50, var(--ramp--chroma--50)))
       calc(h + var(--ramp--hue--50) * var(--shade--structure--shift))
   );
   --shade--structure--100: oklch(
-    from var(--shade--structure) var(--ramp--lightness--100) calc(c * var(--ramp--chroma--100))
+    from var(--shade--structure) var(--ramp--lightness--100)
+      calc(c * var(--shade--structure--chroma--100, var(--ramp--chroma--100)))
       calc(h + var(--ramp--hue--100) * var(--shade--structure--shift))
   );
   --shade--structure--200: oklch(
-    from var(--shade--structure) var(--ramp--lightness--200) calc(c * var(--ramp--chroma--200))
+    from var(--shade--structure) var(--ramp--lightness--200)
+      calc(c * var(--shade--structure--chroma--200, var(--ramp--chroma--200)))
       calc(h + var(--ramp--hue--200) * var(--shade--structure--shift))
   );
   --shade--structure--300: oklch(
-    from var(--shade--structure) var(--ramp--lightness--300) calc(c * var(--ramp--chroma--300))
+    from var(--shade--structure) var(--ramp--lightness--300)
+      calc(c * var(--shade--structure--chroma--300, var(--ramp--chroma--300)))
       calc(h + var(--ramp--hue--300) * var(--shade--structure--shift))
   );
   --shade--structure--400: oklch(
-    from var(--shade--structure) var(--ramp--lightness--400) calc(c * var(--ramp--chroma--400))
+    from var(--shade--structure) var(--ramp--lightness--400)
+      calc(c * var(--shade--structure--chroma--400, var(--ramp--chroma--400)))
       calc(h + var(--ramp--hue--400) * var(--shade--structure--shift))
   );
   --shade--structure--500: oklch(
-    from var(--shade--structure) var(--ramp--lightness--500) calc(c * var(--ramp--chroma--500))
+    from var(--shade--structure) var(--ramp--lightness--500)
+      calc(c * var(--shade--structure--chroma--500, var(--ramp--chroma--500)))
       calc(h + var(--ramp--hue--500) * var(--shade--structure--shift))
   );
   --shade--structure--600: oklch(
-    from var(--shade--structure) var(--ramp--lightness--600) calc(c * var(--ramp--chroma--600))
+    from var(--shade--structure) var(--ramp--lightness--600)
+      calc(c * var(--shade--structure--chroma--600, var(--ramp--chroma--600)))
       calc(h + var(--ramp--hue--600) * var(--shade--structure--shift))
   );
   --shade--structure--700: oklch(
-    from var(--shade--structure) var(--ramp--lightness--700) calc(c * var(--ramp--chroma--700))
+    from var(--shade--structure) var(--ramp--lightness--700)
+      calc(c * var(--shade--structure--chroma--700, var(--ramp--chroma--700)))
       calc(h + var(--ramp--hue--700) * var(--shade--structure--shift))
   );
   --shade--structure--800: oklch(
-    from var(--shade--structure) var(--ramp--lightness--800) calc(c * var(--ramp--chroma--800))
+    from var(--shade--structure) var(--ramp--lightness--800)
+      calc(c * var(--shade--structure--chroma--800, var(--ramp--chroma--800)))
       calc(h + var(--ramp--hue--800) * var(--shade--structure--shift))
   );
   --shade--structure--900: oklch(
-    from var(--shade--structure) var(--ramp--lightness--900) calc(c * var(--ramp--chroma--900))
+    from var(--shade--structure) var(--ramp--lightness--900)
+      calc(c * var(--shade--structure--chroma--900, var(--ramp--chroma--900)))
       calc(h + var(--ramp--hue--900) * var(--shade--structure--shift))
   );
 
   /* Derived hue-shifted ramps: accent (structural emphasis & focus) */
   --shade--accent--50: oklch(
-    from var(--shade--accent) var(--ramp--lightness--50) calc(c * var(--ramp--chroma--50))
+    from var(--shade--accent) var(--ramp--lightness--50)
+      calc(c * var(--shade--accent--chroma--50, var(--ramp--chroma--50)))
       calc(h + var(--ramp--hue--50) * var(--shade--accent--shift))
   );
   --shade--accent--100: oklch(
-    from var(--shade--accent) var(--ramp--lightness--100) calc(c * var(--ramp--chroma--100))
+    from var(--shade--accent) var(--ramp--lightness--100)
+      calc(c * var(--shade--accent--chroma--100, var(--ramp--chroma--100)))
       calc(h + var(--ramp--hue--100) * var(--shade--accent--shift))
   );
   --shade--accent--200: oklch(
-    from var(--shade--accent) var(--ramp--lightness--200) calc(c * var(--ramp--chroma--200))
+    from var(--shade--accent) var(--ramp--lightness--200)
+      calc(c * var(--shade--accent--chroma--200, var(--ramp--chroma--200)))
       calc(h + var(--ramp--hue--200) * var(--shade--accent--shift))
   );
   --shade--accent--300: oklch(
-    from var(--shade--accent) var(--ramp--lightness--300) calc(c * var(--ramp--chroma--300))
+    from var(--shade--accent) var(--ramp--lightness--300)
+      calc(c * var(--shade--accent--chroma--300, var(--ramp--chroma--300)))
       calc(h + var(--ramp--hue--300) * var(--shade--accent--shift))
   );
   --shade--accent--400: oklch(
-    from var(--shade--accent) var(--ramp--lightness--400) calc(c * var(--ramp--chroma--400))
+    from var(--shade--accent) var(--ramp--lightness--400)
+      calc(c * var(--shade--accent--chroma--400, var(--ramp--chroma--400)))
       calc(h + var(--ramp--hue--400) * var(--shade--accent--shift))
   );
   --shade--accent--500: oklch(
-    from var(--shade--accent) var(--ramp--lightness--500) calc(c * var(--ramp--chroma--500))
+    from var(--shade--accent) var(--ramp--lightness--500)
+      calc(c * var(--shade--accent--chroma--500, var(--ramp--chroma--500)))
       calc(h + var(--ramp--hue--500) * var(--shade--accent--shift))
   );
   --shade--accent--600: oklch(
-    from var(--shade--accent) var(--ramp--lightness--600) calc(c * var(--ramp--chroma--600))
+    from var(--shade--accent) var(--ramp--lightness--600)
+      calc(c * var(--shade--accent--chroma--600, var(--ramp--chroma--600)))
       calc(h + var(--ramp--hue--600) * var(--shade--accent--shift))
   );
   --shade--accent--700: oklch(
-    from var(--shade--accent) var(--ramp--lightness--700) calc(c * var(--ramp--chroma--700))
+    from var(--shade--accent) var(--ramp--lightness--700)
+      calc(c * var(--shade--accent--chroma--700, var(--ramp--chroma--700)))
       calc(h + var(--ramp--hue--700) * var(--shade--accent--shift))
   );
   --shade--accent--800: oklch(
-    from var(--shade--accent) var(--ramp--lightness--800) calc(c * var(--ramp--chroma--800))
+    from var(--shade--accent) var(--ramp--lightness--800)
+      calc(c * var(--shade--accent--chroma--800, var(--ramp--chroma--800)))
       calc(h + var(--ramp--hue--800) * var(--shade--accent--shift))
   );
   --shade--accent--900: oklch(
-    from var(--shade--accent) var(--ramp--lightness--900) calc(c * var(--ramp--chroma--900))
+    from var(--shade--accent) var(--ramp--lightness--900)
+      calc(c * var(--shade--accent--chroma--900, var(--ramp--chroma--900)))
       calc(h + var(--ramp--hue--900) * var(--shade--accent--shift))
   );
 
   /* Derived hue-shifted ramps: signal (strictly interactive states) */
   --shade--signal--50: oklch(
-    from var(--shade--signal) var(--ramp--lightness--50) calc(c * var(--ramp--chroma--50))
+    from var(--shade--signal) var(--ramp--lightness--50)
+      calc(c * var(--shade--signal--chroma--50, var(--ramp--chroma--50)))
       calc(h + var(--ramp--hue--50) * var(--shade--signal--shift))
   );
   --shade--signal--100: oklch(
-    from var(--shade--signal) var(--ramp--lightness--100) calc(c * var(--ramp--chroma--100))
+    from var(--shade--signal) var(--ramp--lightness--100)
+      calc(c * var(--shade--signal--chroma--100, var(--ramp--chroma--100)))
       calc(h + var(--ramp--hue--100) * var(--shade--signal--shift))
   );
   --shade--signal--200: oklch(
-    from var(--shade--signal) var(--ramp--lightness--200) calc(c * var(--ramp--chroma--200))
+    from var(--shade--signal) var(--ramp--lightness--200)
+      calc(c * var(--shade--signal--chroma--200, var(--ramp--chroma--200)))
       calc(h + var(--ramp--hue--200) * var(--shade--signal--shift))
   );
   --shade--signal--300: oklch(
-    from var(--shade--signal) var(--ramp--lightness--300) calc(c * var(--ramp--chroma--300))
+    from var(--shade--signal) var(--ramp--lightness--300)
+      calc(c * var(--shade--signal--chroma--300, var(--ramp--chroma--300)))
       calc(h + var(--ramp--hue--300) * var(--shade--signal--shift))
   );
   --shade--signal--400: oklch(
-    from var(--shade--signal) var(--ramp--lightness--400) calc(c * var(--ramp--chroma--400))
+    from var(--shade--signal) var(--ramp--lightness--400)
+      calc(c * var(--shade--signal--chroma--400, var(--ramp--chroma--400)))
       calc(h + var(--ramp--hue--400) * var(--shade--signal--shift))
   );
   --shade--signal--500: oklch(
-    from var(--shade--signal) var(--ramp--lightness--500) calc(c * var(--ramp--chroma--500))
+    from var(--shade--signal) var(--ramp--lightness--500)
+      calc(c * var(--shade--signal--chroma--500, var(--ramp--chroma--500)))
       calc(h + var(--ramp--hue--500) * var(--shade--signal--shift))
   );
   --shade--signal--600: oklch(
-    from var(--shade--signal) var(--ramp--lightness--600) calc(c * var(--ramp--chroma--600))
+    from var(--shade--signal) var(--ramp--lightness--600)
+      calc(c * var(--shade--signal--chroma--600, var(--ramp--chroma--600)))
       calc(h + var(--ramp--hue--600) * var(--shade--signal--shift))
   );
   --shade--signal--700: oklch(
-    from var(--shade--signal) var(--ramp--lightness--700) calc(c * var(--ramp--chroma--700))
+    from var(--shade--signal) var(--ramp--lightness--700)
+      calc(c * var(--shade--signal--chroma--700, var(--ramp--chroma--700)))
       calc(h + var(--ramp--hue--700) * var(--shade--signal--shift))
   );
   --shade--signal--800: oklch(
-    from var(--shade--signal) var(--ramp--lightness--800) calc(c * var(--ramp--chroma--800))
+    from var(--shade--signal) var(--ramp--lightness--800)
+      calc(c * var(--shade--signal--chroma--800, var(--ramp--chroma--800)))
       calc(h + var(--ramp--hue--800) * var(--shade--signal--shift))
   );
   --shade--signal--900: oklch(
-    from var(--shade--signal) var(--ramp--lightness--900) calc(c * var(--ramp--chroma--900))
+    from var(--shade--signal) var(--ramp--lightness--900)
+      calc(c * var(--shade--signal--chroma--900, var(--ramp--chroma--900)))
       calc(h + var(--ramp--hue--900) * var(--shade--signal--shift))
   );
 

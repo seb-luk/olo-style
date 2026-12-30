@@ -87,7 +87,7 @@ Because `--_page-w`, `--_inner`, `--_col-w`, `--_gap`, and `--_margin` are regis
 --shade--accent--200: oklch(
   from var(--shade--accent)
   var(--ramp--lightness--200)
-  calc(c * var(--ramp--chroma--200))
+  calc(c * var(--shade--accent--chroma--200, var(--ramp--chroma--200)))
   calc(h + var(--ramp--hue--200) * var(--shade--accent--shift))
 );
 ```

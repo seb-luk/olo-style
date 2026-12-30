@@ -51,3 +51,14 @@ for (const name of bundles) {
     assert.doesNotMatch(css, /--lightningcss-/, 'light-dark() has to stay native for .scheme-* scopes');
   });
 }
+
+test('every shade takes the chroma step of its own family first', () => {
+  const css = files.get('color.css').replace(/\s+/g, '');
+  for (const family of ['neutral', 'base', 'structure', 'accent', 'signal']) {
+    for (const step of [50, 100, 200, 300, 400, 500, 600, 700, 800, 900]) {
+      const shade = css.match(new RegExp(`--shade--${family}--${step}:([^;}]+)`))?.[1] ?? '';
+      assert.ok(shade.includes(`var(--shade--${family}--chroma--${step},var(--ramp--chroma--${step}))`), shade);
+      assert.ok(shade.includes(`var(--shade--${family}--shift)`), shade);
+    }
+  }
+});
