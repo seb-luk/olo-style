@@ -128,6 +128,7 @@ npm install olo-style
 | `olo-style` | Everything, including the reset and the default element styles |
 | `olo-style/layout`, `/color`, `/type`, `/icon` | One area, [without the reset and element styles](./docs/recipes.md#7-standalone-single-area-usage) |
 | `olo-style/icons.svg` | The SVG sprite |
+| `olo-style/shades` | The 50 shades of a theme [in JavaScript](./docs/reference/color.md#shades-in-javascript), for programs that write colours into files |
 | `olo-style/src` | The uncompiled source, for using the [named breakpoints](./docs/reference/layout.md#1-breakpoints) in your own CSS |
 
 ### 2. CDN (No Bundler)

@@ -142,3 +142,26 @@ The scopes don't set a background. Add one with a class such as `.bg-canvas`. Vi
 | `.bd-100` | `border: 1px solid var(--color--structure--border--100)` |
 | `.bd-200` | `border: 1px solid var(--color--structure--border--200)` |
 | `.bd-300` | `border: 1px solid var(--color--structure--border--300)` |
+
+---
+
+## Shades in JavaScript
+
+A program that has no browser, such as a server that writes colours into an SVG, can calculate the same 50 shades:
+
+```js
+import { deriveShades, toShade } from 'olo-style/shades';
+
+const shades = deriveShades({
+  neutral: { color: '#6b7280' },
+  base: { color: 'oklch(0.58 0.15 136)', shift: 76, chroma: { 200: 0.9 } },
+  structure: { color: '#334155', shift: 16 },
+  accent: { color: '#0ea5a4', shift: 24 },
+  signal: { color: '#dc2626', shift: -16 },
+});
+shades['base-300']; // { hex, oklch }
+toShade('#0ea5a4'); // one colour in both ways
+```
+
+- `color` is a hex value or `oklch()`, and `shift` and `chroma` are those of the CSS.
+- `hex` is what a screen with sRGB shows, and `oklch` is exact.

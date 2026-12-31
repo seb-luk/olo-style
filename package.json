@@ -1,6 +1,6 @@
 {
   "name": "olo-style",
-  "version": "0.0.2",
+  "version": "0.1.0",
   "description": "Layered, zero-dependency CSS UI foundation for layout, color, typography, and iconography",
   "license": "MIT",
   "author": "Sebastian Luksic",
@@ -52,6 +52,10 @@
       "style": "./dist/icon.css",
       "default": "./dist/icon.css"
     },
+    "./shades": {
+      "types": "./src/shades.d.ts",
+      "default": "./src/shades.js"
+    },
     "./icons.svg": "./dist/icons.svg",
     "./package.json": "./package.json"
   },
@@ -67,7 +71,7 @@
     "generate": "node scripts/generate.mjs",
     "lint:tokens": "node scripts/lint-tokens.mjs",
     "build": "node scripts/generate.mjs && vite build",
-    "test": "npm run lint:tokens && node --test scripts/bundles.spec.mjs",
+    "test": "npm run lint:tokens && node --test scripts/bundles.spec.mjs scripts/shades.spec.mjs",
     "prepack": "npm run build"
   },
   "devDependencies": {
