@@ -3,6 +3,7 @@
   font: var(--text--title);
   letter-spacing: var(--text--tracking--heading);
   color: var(--color--text--headline, inherit);
+  text-wrap-style: balance;
   hyphens: none;
 }
 
@@ -15,6 +16,7 @@
   font: var(--text--head1);
   letter-spacing: var(--text--tracking--heading);
   color: var(--color--text--headline, inherit);
+  text-wrap-style: balance;
   hyphens: none;
 }
 
@@ -28,6 +30,7 @@
   font: var(--text--head2);
   letter-spacing: var(--text--tracking--heading);
   color: var(--color--text--headline, inherit);
+  text-wrap-style: balance;
   hyphens: none;
 }
 
@@ -40,26 +43,31 @@
   font: var(--text--head3);
   letter-spacing: var(--text--tracking--heading);
   color: var(--color--text--headline, inherit);
+  text-wrap-style: balance;
 }
 
 :where(.t-h4) {
   font: var(--text--head4);
   letter-spacing: var(--text--tracking--heading);
   color: var(--color--text--headline, inherit);
+  text-wrap-style: balance;
 }
 
 :where(.t-h5) {
   font: var(--text--head5);
   letter-spacing: var(--text--tracking--heading);
   color: var(--color--text--headline, inherit);
+  text-wrap-style: balance;
 }
 
 :where(.t-body) {
   font: var(--text--body);
+  text-wrap-style: pretty;
 }
 
 :where(.t-body-strong) {
   font: var(--text--body-strong);
+  text-wrap-style: pretty;
 }
 
 :where(.t-marginalia) {
@@ -78,14 +86,6 @@
 
 :where(.t-measure) {
   max-inline-size: var(--layout--measure);
-}
-
-:where(.t-balance) {
-  text-wrap: balance;
-}
-
-:where(.t-pretty) {
-  text-wrap: pretty;
 }
 
 :where(.t-upper) {

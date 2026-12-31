@@ -13,6 +13,7 @@ h4,
 h5 {
   color: var(--color--text--headline);
   letter-spacing: var(--text--tracking--heading);
+  text-wrap-style: balance;
   margin-block: 0;
 }
 
@@ -40,6 +41,14 @@ h5 {
 
 p {
   margin-block: 0;
+}
+
+/* Not on body: text-wrap-style is inherited, and would reach controls and editable text */
+p,
+li,
+blockquote,
+figcaption {
+  text-wrap-style: pretty;
 }
 
 strong,

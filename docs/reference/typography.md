@@ -79,16 +79,27 @@ Every role exposes a bundled `font` shorthand (`--text--<role>`), plus individua
 
 | Class | Applies |
 | :--- | :--- |
-| `.t-title` | `font: var(--text--title)`, headline color, `hyphens: none` |
+| `.t-title` | `font: var(--text--title)`, headline color, `hyphens: none`, balanced lines |
 | `.t-title-tagline` | `font: var(--text--title-tagline)`, primary ink |
-| `.t-h1` | `font: var(--text--head1)`, headline color, `hyphens: none` |
+| `.t-h1` | `font: var(--text--head1)`, headline color, `hyphens: none`, balanced lines |
 | `.t-h1-tagline` | `font: var(--text--head1-tagline)`, primary ink |
-| `.t-h2` | `font: var(--text--head2)`, headline color, `hyphens: none` |
+| `.t-h2` | `font: var(--text--head2)`, headline color, `hyphens: none`, balanced lines |
 | `.t-h2-tagline` | `font: var(--text--head2-tagline)`, primary ink |
-| `.t-h3`, `.t-h4`, `.t-h5` | Corresponding heading shorthand + headline color |
-| `.t-body`, `.t-body-strong` | Body / strong body shorthand |
+| `.t-h3`, `.t-h4`, `.t-h5` | Corresponding heading shorthand + headline color, balanced lines |
+| `.t-body`, `.t-body-strong` | Body / strong body shorthand, pretty line breaks |
 | `.t-marginalia` | Marginalia shorthand + secondary ink |
 | `.t-code` | Monospace code shorthand |
+
+### Line Breaks
+
+Headings and running text choose good line breaks by default, so there are no classes for it:
+
+| Text | Default | Effect |
+| :--- | :--- | :--- |
+| `h1`–`h5`, `.t-title`, `.t-h1`–`.t-h5` | `text-wrap-style: balance` | Lines of similar length |
+| `p`, `li`, `blockquote`, `figcaption`, `.t-body`, `.t-body-strong` | `text-wrap-style: pretty` | No single word on the last line |
+
+The element defaults are only in the full bundle, the class defaults also in `olo-style/type`. Browsers without support wrap as usual. To opt out, set `text-wrap-style: auto` in your own CSS.
 
 ### Modifiers & Scopes
 
@@ -96,8 +107,6 @@ Every role exposes a bundled `font` shorthand (`--text--<role>`), plus individua
 | :--- | :--- |
 | `.t-tabular` | `font-variant-numeric: tabular-nums` (metrics, dates, tables) |
 | `.t-measure` | `max-inline-size: var(--layout--measure)` (`64ch`) |
-| `.t-balance` | `text-wrap: balance` |
-| `.t-pretty` | `text-wrap: pretty` |
 | `.t-upper` | `text-transform: uppercase` + wide tracking |
 | `.t-hyphens` / `.t-no-hyphens` | `hyphens: auto` / `hyphens: none` |
 | `.t-truncate` | Single-line ellipsis truncation |
