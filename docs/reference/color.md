@@ -12,9 +12,9 @@ Complete reference of all customizable properties, shade ramps, semantic tokens,
 
 | Family | Anchor Property | Default | Shift Property | Default Shift | Role |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Neutral** | `--shade--neutral` | `#6b7280` | `--shade--neutral--shift` | `0` | Body ink, secondary text, dividers |
+| **Neutral** | `--shade--neutral` | `#6b7280` | `--shade--neutral--shift` | `0` | No semantic token uses it. For your own tokens and for drawings |
 | **Base** | `--shade--base` | `#f5f5f4` | `--shade--base--shift` | `0` | Light canvas, subtle surfaces, dark borders |
-| **Structure** | `--shade--structure` | `#334155` | `--shade--structure--shift` | `16` | Structural ink, borders, shadows, dark canvas |
+| **Structure** | `--shade--structure` | `#334155` | `--shade--structure--shift` | `16` | Text, structural ink, borders, shadows, dark canvas |
 | **Accent** | `--shade--accent` | `#0ea5a4` | `--shade--accent--shift` | `24` | Highlight surfaces, text highlights, light focus |
 | **Signal** | `--shade--signal` | `#dc2626` | `--shade--signal--shift` | `-16` | Strictly interactive actions, links, hover/active states |
 
@@ -84,9 +84,9 @@ All semantic tokens use native `light-dark()` and respond automatically to `colo
 
 | Property | Light Default | Dark Default | Usage |
 | :--- | :--- | :--- | :--- |
-| `--color--text--headline` | `--shade--structure--900` | `--shade--neutral--100` | Display titles and headings |
-| `--color--text--primary` | `--shade--structure--900` | `--shade--neutral--100` | Body copy and primary UI labels |
-| `--color--text--secondary` | `--shade--neutral--600` | `--shade--structure--200` | Captions, metadata, marginalia |
+| `--color--text--headline` | `--shade--structure--900` | `--shade--structure--100` | Display titles and headings |
+| `--color--text--primary` | `--shade--structure--900` | `--shade--structure--100` | Body copy and primary UI labels |
+| `--color--text--secondary` | `--shade--structure--600` | `--shade--structure--300` | Captions, metadata, marginalia |
 | `--color--text--highlight` | `--shade--accent--700` | `--shade--accent--200` | Structural text highlights and kickers |
 | `--color--text--on-interactive` | `--shade--white` | `--shade--white` | Text on primary interactive fills |
 

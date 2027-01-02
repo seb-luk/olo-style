@@ -268,9 +268,9 @@
   --color--surface--elevated: light-dark(var(--shade--structure--50), var(--shade--structure--800));
 
   /* Semantic tokens: text */
-  --color--text--headline: light-dark(var(--shade--structure--900), var(--shade--neutral--100));
-  --color--text--primary: light-dark(var(--shade--structure--900), var(--shade--neutral--100));
-  --color--text--secondary: light-dark(var(--shade--neutral--600), var(--shade--structure--200));
+  --color--text--headline: light-dark(var(--shade--structure--900), var(--shade--structure--100));
+  --color--text--primary: light-dark(var(--shade--structure--900), var(--shade--structure--100));
+  --color--text--secondary: light-dark(var(--shade--structure--600), var(--shade--structure--300));
   --color--text--highlight: light-dark(var(--shade--accent--700), var(--shade--accent--200));
   --color--text--on-interactive: var(--shade--white);
 
